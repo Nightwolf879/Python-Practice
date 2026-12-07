@@ -63,3 +63,18 @@ self.x vs x in a method?
 self.x is stored on the obj and persists where as x is local and disappears when the method returns.
 
 rule: don't pass in data the obj already holds.
+
+Instance Variable and Class Variables
+
+Instance Variables belong to one obj. Crested with "self.x" every obj has its own copy.
+Class variable belongs to the class, defined in the class body(outside method) all objects share one copy it's like java's static field.
+You can access a class var with ClaccName.var or self.var.
+Python checks the object first, then the class if the obj has no such attribute, it falls back to the class variable.
+Assigning through an object never changes the class var. 'obj.var = 5' creates a new instance var that hides the class one.
+To change the shared value, assign through the class.
+Ex: ClassName.var = 5
+Use class variables for constants and shared data. As in common data like school name or company name.
+Use instances variables for pre-Object data. Like student's name, age or marks.
+Basically
+Class variable = Shared data
+Instance variable = Individual data
