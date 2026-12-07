@@ -1,0 +1,52 @@
+Introduction to OOP: It organizes code around objects. An object contains two things Data, Behaviour.
+
+There are four pillars in OOP they are
+
+1. Encapsulation - Keep data and methods together and controls the access to it.
+2. Inheritance - A class reuses and extends to another class.
+3. Polymorphism - One interface many forms(same method diff behaviour).
+4. Abstraction - Shows what an object does but hides how it does it.
+
+Python OOP
+
+Here everything is an object like in java 'int' is an primitive and 'Integer' is an obj but python has no primitives
+
+We use classes when they help organize ur code not because the lang forces you to.
+
+In py a variable is a name that points to to a obj. This works like java obj reference, except that it applies to everything in py including numbers.
+
+'is' checks identity(like java's '==' on obj) and '==' checks value. This comparison is a very common interview question.
+
+== compares values.
+
+is compares obj reference address.
+
+`a.copy()` gives you a real copy of a.
+
+Interview Questions
+
+1. What is OOP?
+2. What are the four pillars of OOP?
+3. Is py a purely object-oriented language?
+4. What is the difference between is and ==?
+5. What are the advantages of OOP?
+
+A class is a blueprint which describes what something should look like but is not the thing.
+
+An object is the thing created based on the blueprint.
+
+Naming convention uses PascalCase the same as java.
+
+Variables and methods use snake_case that's diff from java's camelCase.
+
+`__dict__` used to look attributes of an object cause objects store data in dictionary format.
+
+`del` used to delete attributes
+
+getattr and setattr are handy when the attribute name is stored in a variable.
+
+Python uses elif instead of else if.
+
+Everytime an object is created **init**() is initializes that object and self refers to that particular obj. Its instance attributes belong to that particular obj.
+
+One class --> Multiple objs --> Each obj has its own instance attributes. This is a fundamental concept of OOP.
