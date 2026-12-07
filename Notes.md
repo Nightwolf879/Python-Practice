@@ -50,3 +50,16 @@ Python uses elif instead of else if.
 Everytime an object is created **init**() is initializes that object and self refers to that particular obj. Its instance attributes belong to that particular obj.
 
 One class --> Multiple objs --> Each obj has its own instance attributes. This is a fundamental concept of OOP.
+
+What is self?
+The current instance, passed automatically as the argument to instance methods it's used to access that object's attrs and methods.
+
+Ans self is not a keyword, it's a convention.
+
+Why does py need an explicit self?
+self.x clearly separates attributes from local variables, and it reflects how py really works obj.method() is Class.method(obj).
+
+self.x vs x in a method?
+self.x is stored on the obj and persists where as x is local and disappears when the method returns.
+
+rule: don't pass in data the obj already holds.
