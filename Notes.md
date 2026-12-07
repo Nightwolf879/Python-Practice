@@ -78,3 +78,14 @@ Use instances variables for pre-Object data. Like student's name, age or marks.
 Basically
 Class variable = Shared data
 Instance variable = Individual data
+
+Instance Methods:
+It is a regular method that takes `self` as its first parameter and works on one boj's data.
+
+if you call it obj.method() py turns it into Class.method(obj).
+It can read and change the obj's attributes through self.
+It can call other instance methods like self.other_method().
+Like all the other methods for it too self has to go first then you can add extra parameters.
+It can return a value or just do something.
+Methods that only change state usually return `None`.
+Instance methods need an object and can access instance data. Class methods get the class and static methods get neither.
