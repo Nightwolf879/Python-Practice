@@ -105,3 +105,9 @@ It's mark is `@staticmethod` above the 'def' line.
 basically it doesn't give name and school directly like 'self' and 'cls' do.
 It is used for helper functions that are related to class but don't need any object or class data.
 It is a method inside a class that doesn't get self or cls and is defined with `@staticmethod` it behaves like a normal function grouped with the class.
+
+Encapsulation:
+
+Encapsulation means bundling data and methods that work on it into one class, and controlling access to that data so it can't be changed carelessly from outside. The main goal on encapsulation is protection, instead of letting anyone write acc.balance = -5000, you make them go through methods like deposit that check rules first.
+In java you enforce this with 'private' fields plus getter and setters. Py had no real 'private' it uses naming conventions instead.
+Python trusts in you that you will follow the convention rather than blocking you. Encapsulation is not only about hiding it also about keeping the rules for the data inside the class so even obj stays in a valid state.
