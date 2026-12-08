@@ -97,3 +97,11 @@ Its first parameter is 'cls' this is just like instance method's 'self'. It mean
 This can be used as an alternative method for creating an object cause we get only one `__init__`. It can also be used for changing class variable, it looks like a static method but it automatically receives the class, so it also works properly for subclasses.
 To do constructor overloading in py we use default arguments, or class methods as alternative constructors.
 It uses cls() instead of the class name so that subclasses get an obj of their own type.
+
+Static Methods:
+
+It is a plain function that lives inside a class it dosen't have neither 'self' or 'cls'.
+It's mark is `@staticmethod` above the 'def' line.
+basically it doesn't give name and school directly like 'self' and 'cls' do.
+It is used for helper functions that are related to class but don't need any object or class data.
+It is a method inside a class that doesn't get self or cls and is defined with `@staticmethod` it behaves like a normal function grouped with the class.
