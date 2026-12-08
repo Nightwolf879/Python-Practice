@@ -68,7 +68,7 @@ Instance Variable and Class Variables
 
 Instance Variables belong to one obj. Crested with "self.x" every obj has its own copy.
 Class variable belongs to the class, defined in the class body(outside method) all objects share one copy it's like java's static field.
-You can access a class var with ClaccName.var or self.var.
+You can access a class var with ClassName.var or self.var.
 Python checks the object first, then the class if the obj has no such attribute, it falls back to the class variable.
 Assigning through an object never changes the class var. 'obj.var = 5' creates a new instance var that hides the class one.
 To change the shared value, assign through the class.
@@ -89,3 +89,11 @@ Like all the other methods for it too self has to go first then you can add extr
 It can return a value or just do something.
 Methods that only change state usually return `None`.
 Instance methods need an object and can access instance data. Class methods get the class and static methods get neither.
+
+Class Method:
+
+A normal method works on one obj but a class method works on the whole class. You mark it with `@classmethod` on the line above 'def'.
+Its first parameter is 'cls' this is just like instance method's 'self'. It means "the class itself"
+This can be used as an alternative method for creating an object cause we get only one `__init__`. It can also be used for changing class variable, it looks like a static method but it automatically receives the class, so it also works properly for subclasses.
+To do constructor overloading in py we use default arguments, or class methods as alternative constructors.
+It uses cls() instead of the class name so that subclasses get an obj of their own type.
