@@ -155,3 +155,10 @@ py supports all five directly unlike java.
 General mistakes made by people is assuming python bans multiple inheritance like java, it allows but must understand MRO(Method Resolution Order) when parents share methods names.
 In multilevel inheritance long chains become hard to follow.
 In it every "**init**" that exists needs to call "super().**init**()" or the upper levels never get set up.
+
+Method Overriding:
+
+Method Overriding means a child class defines a method with the same name as one in its parent, so the child's version is used for child objs. No special keyword is needed java's @Override is optional there, and python has nothing like it just reuse the name.
+Python checks the obj's own class first, then moves up the parent chain and stops st the first match thats why the child's version wins. The parent's version is not deleted parent's object still use it and the child can call it with super().
+Python ignores the signature only the name matters. So the parameters don't have to match tho they should in good design.
+Overriding **init** is also overriding and thats why you need super().**init**()
