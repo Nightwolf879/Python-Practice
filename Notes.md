@@ -111,3 +111,12 @@ Encapsulation:
 Encapsulation means bundling data and methods that work on it into one class, and controlling access to that data so it can't be changed carelessly from outside. The main goal on encapsulation is protection, instead of letting anyone write acc.balance = -5000, you make them go through methods like deposit that check rules first.
 In java you enforce this with 'private' fields plus getter and setters. Py had no real 'private' it uses naming conventions instead.
 Python trusts in you that you will follow the convention rather than blocking you. Encapsulation is not only about hiding it also about keeping the rules for the data inside the class so even obj stays in a valid state.
+
+Access Modifiers:
+
+Unlike java which has public, private, private keywords but py doesn't have keywords it only has naming conventions.
+Public: 'name' no underscore accessible to anywhere this is the default.
+Protected: \_name one underscore a convention meaning "internal use for this class and subclasses" this isnt a rule as we know py doesn't enforce rules.
+Private: '\_\_name' two underscores py applies name mangling, it renames the attribute to \_ClassName\_\_name"name which makes accidental access from outside fail.
+Name mangling is not real security you can still reach it as obj.\_ClassName\_\_name. Names with two underscores on both sides are called dunder methods ans are not mangled.
+Mangling exists because it stops a subclass from accidentally overwriting a parent's private attribute.
