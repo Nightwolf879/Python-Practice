@@ -134,3 +134,11 @@ There are three decorators:
 
 The property and stored value are stored with different name property being 'marks' and value being '\_marks' and it lets the method be accessed like an attribute, so you can add logic to attribute access without changing how callers use it.
 There are two types of property Read-only property where you write only the getter and if you try to re-assign you will raise AttributeError. Next is the Computes property where a getter that calculates its value from other attributes so it never goes out of date.
+
+Inheritance:
+
+It lets a class(child) reuse the attributes and methods of another class(parent)
+put the parent in parenthesis class Dog(Animal):. Here (Parent) is the equivalent to java's extends the child gets everything the parent has and can add its own methods or override parent ones.
+if the child has no '**init**' then it uses the parent's '**init**'. In cases where the child denies its own '**init**' the parent doesn't run automatically. You must call it with 'super().**init**(...)'
+Every class implicitly inherits from object, the root class(like Java's obj)
+isinstance(obj, Parent) is True for the parent and any of its children. issubclass(Dog, Animal) checks classes.
