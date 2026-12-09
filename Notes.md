@@ -120,3 +120,17 @@ Protected: \_name one underscore a convention meaning "internal use for this cla
 Private: '\_\_name' two underscores py applies name mangling, it renames the attribute to \_ClassName\_\_name"name which makes accidental access from outside fail.
 Name mangling is not real security you can still reach it as obj.\_ClassName\_\_name. Names with two underscores on both sides are called dunder methods ans are not mangled.
 Mangling exists because it stops a subclass from accidentally overwriting a parent's private attribute.
+
+Getters and Setters(@property):
+
+Before we wrote get_marks() and set_marks() like java it works but callers have to write s.set_marks(90) instead of s.marks = 90
+@property gives you the best of both, callers write s.marks and s.marks = 90 like a normal att, but ur getter and setter code runs behind the scenes, so validation still happens.
+In py it starts with public attribute and you switch to @property only when you need a rule and callers don't have to change because the syntax runs behind the scenes, so validation still happens.
+There are three decorators:
+
+- @property marks the getter
+- @name.setter marks the setter
+- @name.deleter marks the deleter
+
+The property and stored value are stored with different name property being 'marks' and value being '\_marks' and it lets the method be accessed like an attribute, so you can add logic to attribute access without changing how callers use it.
+There are two types of property Read-only property where you write only the getter and if you try to re-assign you will raise AttributeError. Next is the Computes property where a getter that calculates its value from other attributes so it never goes out of date.
