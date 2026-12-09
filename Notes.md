@@ -142,3 +142,16 @@ put the parent in parenthesis class Dog(Animal):. Here (Parent) is the equivalen
 if the child has no '**init**' then it uses the parent's '**init**'. In cases where the child denies its own '**init**' the parent doesn't run automatically. You must call it with 'super().**init**(...)'
 Every class implicitly inherits from object, the root class(like Java's obj)
 isinstance(obj, Parent) is True for the parent and any of its children. issubclass(Dog, Animal) checks classes.
+
+Types of Inheritance:
+
+There are five types of inheritances the first four are about the shape of the class tree and the last is a mix.
+Single: one child, one parent. Ex: 'class B(A)'
+Multilevel: a chain. 'class C(B) and class B(A).
+Hierarchical: one parent, many children. class B(A) and class C(A).
+Multiple: one child, many parents. class C(A, B). This isnt allowed for classes in java but python allows it.
+Hybrid: a combination of two or more of the above for example hierarchical plus multiple.
+py supports all five directly unlike java.
+General mistakes made by people is assuming python bans multiple inheritance like java, it allows but must understand MRO(Method Resolution Order) when parents share methods names.
+In multilevel inheritance long chains become hard to follow.
+In it every "**init**" that exists needs to call "super().**init**()" or the upper levels never get set up.
