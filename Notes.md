@@ -186,3 +186,21 @@ Basic rules in order,
 
 Diamond Problem: B and C both inherit from A and D inherits from B and C. Which A method does D use? Python avoids ambiguity and duplicates A apprears once in the MRO after both B and C
 super() follows the MRO, not "the one parent". In a diamond, super() in B can go to C, not A. That's why every class in the chain should call super(), so each one runs exactly once.
+
+Polymorphism:
+
+It means many forms, the same method name or operation behaves differently depending on the object it's used on.
+
+Python has diff ways to achieve polymorphism:
+
+1. Through inheritance: Children override a parent's method. Same as java's runtime polymorphism.
+
+2. Duck typing: In this method python doesn't care about an object's class, only whether it has the method you call no common parents or interface needed.
+
+3. Built-in polymorphism: len() works on strings, lists, and dicts. '+' adds numbers and joins strings.
+
+4. Operator polymorphism: you own classes can define what '+' means.
+
+Java Difference: Java needs a shared class or interface for polymorphism. Python doesn't because duck typing works with any object that has the right method.
+
+The payoff: you can write one function that works with many types and ass new types later without changing that function.
