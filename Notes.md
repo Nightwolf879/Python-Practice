@@ -172,3 +172,17 @@ in Java super() must be the first line of a constructor. In python it's not forc
 super() follows the MRO, not just "the one parent". This matter with multiple inheritance.
 Unlike java python's is a function call super() and the constructor call is super().**init**(...) not super(...).
 While calling the parent directly is an option it is better to use super(...) because it doesn't hardcode the parent name and works with multiple inheritances.
+
+Multiple Inheritance and MRO:
+
+Multiple Inheritance: A class with more than one parent, java doesn't allow this for classes but python does. MRO is an order in which python searches classes when you call a method or access an attribute. The first class that has the name wins.
+
+Basic rules in order,
+
+1. The class itself comes first
+2. Parents are checked left and right as written in the parentheses.
+3. A parent always comes after all its children
+4. Object is always last.
+
+Diamond Problem: B and C both inherit from A and D inherits from B and C. Which A method does D use? Python avoids ambiguity and duplicates A apprears once in the MRO after both B and C
+super() follows the MRO, not "the one parent". In a diamond, super() in B can go to C, not A. That's why every class in the chain should call super(), so each one runs exactly once.
