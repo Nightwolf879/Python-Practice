@@ -162,3 +162,13 @@ Method Overriding means a child class defines a method with the same name as one
 Python checks the obj's own class first, then moves up the parent chain and stops st the first match thats why the child's version wins. The parent's version is not deleted parent's object still use it and the child can call it with super().
 Python ignores the signature only the name matters. So the parameters don't have to match tho they should in good design.
 Overriding **init** is also overriding and thats why you need super().**init**()
+
+super() Keyword:
+
+`super()` gives you access to the parent class's method from inside a child class. super().**init**() this runs the parent's constructor so the parent's attributes get set up. super().method() runs the parent's version of an overriden method then adds extra behavior.
+super() is a constructor because the above mentioned supers become super().method
+As said before if a child defines its own **init** the parent's does not run automatically. Without super().**init**(), the parent's attributes are never created.
+in Java super() must be the first line of a constructor. In python it's not forced, but call it first as a habit so parent attributes exist before you use them.
+super() follows the MRO, not just "the one parent". This matter with multiple inheritance.
+Unlike java python's is a function call super() and the constructor call is super().**init**(...) not super(...).
+While calling the parent directly is an option it is better to use super(...) because it doesn't hardcode the parent name and works with multiple inheritances.
