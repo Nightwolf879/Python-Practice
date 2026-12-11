@@ -215,3 +215,16 @@ Default arguments: def add(self, a, b=0, c=0)
 \*\*kwargs: accept any number of keyword arguments. These collect extra keywords arguments into a dict.
 Type checks with isinstance inside one method
 These are a few methods you can use to get the same effect as java method overloading.
+
+Abstraction:
+
+It means showing what an object does and hiding how it does it. The user needs to know the interface, not the internals. For example when we press the accelerator in a car it burns fuel and pushes the car forward but we don't know what processes take place inside the engine but we do know that it will push the car forward we use car.drive().
+
+Abstraction vs Encapsulation:
+
+Abstraction is about design it hides complexity and exposes only simple interface. Encapsulation on the other hand is about protecting it bundles data and methods and controlling access to the data.
+There are two ways in python to achieve abstraction
+send_mail() its a simple method that hides the details and the other is abstract classes these are classes that define what methods must exist but leaves the how to its children. This is the formal tool it uses the adc module.
+Java uses abstract classes and interface, python has no interface keyword so abstract classes from adc do both jobs.
+Abstraction is not enforced just by writing a normal class. it only becomes enforced with abstract classes
+Abstraction in python is achieved from abstract classes and abstract methods from adc module.
