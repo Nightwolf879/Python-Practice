@@ -234,3 +234,23 @@ Abstract Classes and Abstract methods:
 Abstract methods are declared in a parent class but has no real implementation children must implement it. An abstract class is a class that has at least one abstract method. it's a template and you cannot create an object from it. In order to use these methods you need abc module you can import abc module and make a class inherit from ABC and then mark them with `@abstractmethod`
 If the children do not implement every abstract method the child is also abstract ans creating it raises 'TypeError'. An abstract class fails at object creation which is much earlier. An abstract class can also have normal methods with **init**, attributes and ready-made behavior that children reuse.
 Unlike python has no interface keyword, so an abstract class with only abstract methods is python's interface. Those methods can still have a busy even if its just pass, children can call it with super(), though that is rare.
+
+Dunder/Magic methods:
+
+Dunder = double underscore they are also called magic methods as in they are special methods named like `__init__` or `__str__`. Python calls them automatically when you use a certain syntax or built-in function on ur obj. You can never call them directly you write len(x) python call `x.__len__()` you write 'a + b' python calls `a.__add__(b)` the mist commonly used one is `__init__` to create an object. These methods define and teach python how ur object should behavewith built-ins like print(), len(), ==, +, [] and for.
+
+Java comparison: `__str__` is like isString(), `__len__` is like sie() .etc..
+
+The most important ones:
+
+`__init__` = Book(...) == Initialize the object
+`__str__` = print(obj), str(obj) == Readable text for user
+`__repr__` = repr(obj), shown in lists and the shell == Unambiguous text for devs
+`__len__` = len(obj) == size of the object
+`__eq__` = a == b == define when two objects are equal
+`__lt__` = a < b (also used by sort) == define ordering
+`__getitem__` = obj[0] == indexing
+`__contain__` = x in obj == Membership test
+`__iter__` = for x in obj == Make the object loopable
+`__call__` = obj() == Make the object callable like a function
+`__del__` = object is destroyed == Cleanup(rarely needed)
