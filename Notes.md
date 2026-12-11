@@ -228,3 +228,9 @@ send_mail() its a simple method that hides the details and the other is abstract
 Java uses abstract classes and interface, python has no interface keyword so abstract classes from adc do both jobs.
 Abstraction is not enforced just by writing a normal class. it only becomes enforced with abstract classes
 Abstraction in python is achieved from abstract classes and abstract methods from adc module.
+
+Abstract Classes and Abstract methods:
+
+Abstract methods are declared in a parent class but has no real implementation children must implement it. An abstract class is a class that has at least one abstract method. it's a template and you cannot create an object from it. In order to use these methods you need abc module you can import abc module and make a class inherit from ABC and then mark them with `@abstractmethod`
+If the children do not implement every abstract method the child is also abstract ans creating it raises 'TypeError'. An abstract class fails at object creation which is much earlier. An abstract class can also have normal methods with **init**, attributes and ready-made behavior that children reuse.
+Unlike python has no interface keyword, so an abstract class with only abstract methods is python's interface. Those methods can still have a busy even if its just pass, children can call it with super(), though that is rare.
