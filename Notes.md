@@ -204,3 +204,14 @@ Python has diff ways to achieve polymorphism:
 Java Difference: Java needs a shared class or interface for polymorphism. Python doesn't because duck typing works with any object that has the right method.
 
 The payoff: you can write one function that works with many types and ass new types later without changing that function.
+
+Method Overloading:
+
+It refers to several methods with the same name but different parameters in one class the compiler picks one based on the arguments. Python supports it in a different way compared to java like if you define a method with the same name as the one already existing it will replace the definition of that method with the latest one.
+This happens because python has no compile-time type checking and a name just points to one object there's no signature-based dispatch.
+But if you still want the do it the java way there are a few methods to get the same effect them being,
+Default arguments: def add(self, a, b=0, c=0)
+\*args: accept any number of positional arguments. These collect extra positional arguments into a tuple.
+\*\*kwargs: accept any number of keyword arguments. These collect extra keywords arguments into a dict.
+Type checks with isinstance inside one method
+These are a few methods you can use to get the same effect as java method overloading.
