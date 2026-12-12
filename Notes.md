@@ -254,3 +254,32 @@ The most important ones:
 `__iter__` = for x in obj == Make the object loopable
 `__call__` = obj() == Make the object callable like a function
 `__del__` = object is destroyed == Cleanup(rarely needed)
+
+Operator Overloading:
+
+Operator overloading means defining what operators like "+, -, \*, ==, <, >" do for you own objects, it works through the dunder methods. Java does not allow operator overloading the sole exception being '+' for strings. Where as python does which is why Vector(1, 2) + Vector(3, 4) works here.
+The method should usually return a new object and leave the originals unchanged. It will return 'NotImplemented' if the operand is a type it doesn't support. Python then tries other options or raises a clean 'TypeError'.
+This is to be used only when the operator's meaning is obvious like adding two vector's makes sense adding two students's doesn't.
+
+Common operator methods:
+
+- == `__add__`
+
+* == `__sub__`
+
+- == `__mul__`
+  / == `__truediv__`
+  // == `__floordiv__`
+  % == `__mod__`
+  \*\* == `__pow__`
+  += == `__iadd__`
+  == == `__eq__`
+  != == `__ne__`
+  < == `__lt__`
+  <= == `__le__`
+  > == `__gt__`
+  > = == `__ge__`
+  > -x == `__neg__`
+  > abs(x) == `__abs__`
+
+NotImplemented and NotImplementedError are not same NotImplemented is a value returned from operator methods to say "i don't support this operand type try something else" where as NotImplementedError is an exception raised in methods that children are supposed to override.
