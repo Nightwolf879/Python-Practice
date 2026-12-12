@@ -283,3 +283,10 @@ Common operator methods:
   > abs(x) == `__abs__`
 
 NotImplemented and NotImplementedError are not same NotImplemented is a value returned from operator methods to say "i don't support this operand type try something else" where as NotImplementedError is an exception raised in methods that children are supposed to override.
+
+Composition:
+
+It means building a class by putting other objects inside it it models a 'has-a' relationship like a car has an engine just like how inheritance is a 'is-a' class.
+In composition the part is owned by the whole the container creates its parts usually inside `__init__`. When the container is destroyed, the parts go with it.
+The outer class delegates work to the inner objs like car.start() it then calls self.engine.start().
+In java also its the same its a field that holds another obj created inside the constructor. Inheritance is generally used so that we can reuse the code and when it doesn't satisfy the 'is-a' test we can use composition instead.
